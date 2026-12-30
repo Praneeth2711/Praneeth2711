@@ -1,18 +1,249 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>👉 Quiz Platform, Mini Transaction App, and AI-based applications<br><br>👯 I’m looking to collaborate on<br>👉 Full Stack Projects, AI tools, and Hackathon ideas<br><br>🤝 I’m looking for help with<br>👉 Advanced backend systems, scaling apps, and real-world deployments<br><br>🌱 I’m currently learning<br>👉 Flutter, Firebase, AI integrations, and System Design<br><br>💬 Ask me about<br>👉 Java, DSA, App Development, and Hackathons<br><br>⚡ Fun fact<br>👉 I build projects fast and focus on real-world impact 🚀<br>
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--                    PRANEETH2711                             -->
+<!-- ═══════════════════════════════════════════════════════════ -->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/praneeth_perumalla?utm_source=qr&igsh=MW51czN2eGQ3eWNtcg==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/praneeth-perumalla-3a2754321) 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:06B6D4&height=220&section=header&text=PRANEETH%20PERUMALLA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Engineer%20%7C%20Builder%20%7C%20Open%20Source%20Contributor&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=plastic&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=plastic&logo=kotlin&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=plastic&logo=apple&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=plastic&logo=glitch&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=plastic&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=plastic&logo=fastify&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=plastic&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=plastic&logo=jenkins&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=plastic&logo=Amazon%20DynamoDB&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=plastic&logo=CrateDB&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=plastic&logo=neo4j&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=plastic&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=plastic&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=plastic&logo=adobeindesign&logoColor=FF3366) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=plastic&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=plastic&logo=Raspberry-Pi) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=plastic&logo=Uber&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Praneeth2711&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Praneeth2711&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Praneeth2711&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
+
+<a href="https://github.com/Praneeth2711">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%F0%9F%9A%80;Cloud+%26+AI+Enthusiast+%E2%98%81%EF%B8%8F;Open+Source+Contributor+%F0%9F%8C%8D;Building+Technology+That+Matters+%E2%9C%A8" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Praneeth2711">
+<img src="https://komarev.com/ghpvc/?username=Praneeth2711&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" />
+</a>
+&nbsp;
+<a href="https://github.com/Praneeth2711?tab=followers">
+<img src="https://img.shields.io/github/followers/Praneeth2711?label=FOLLOWERS&style=for-the-badge&color=6366f1&labelColor=09090b" />
+</a>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Praneeth2711&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ◈ WHO AM I?
+
+```typescript
+const praneeth = {
+    name: "Praneeth Perumalla",
+    role: "Computer Science Undergraduate",
+    university: "Vishnu Institute of Technology",
+
+    interests: [
+        "Full Stack Development",
+        "Cloud Computing",
+        "Generative AI",
+        "Open Source",
+        "System Design"
+    ],
+
+    currently: {
+        building: "Real-world software solutions",
+        exploring: "AI-powered applications",
+        contributing: "Open Source Projects"
+    },
+
+    philosophy: "Build. Break. Learn. Improve. Repeat."
+};
+```
+
+I'm a Computer Science undergraduate passionate about engineering practical software, exploring emerging technologies, and contributing to the developer community.
+
+From building full-stack applications and experimenting with AI to working on cloud technologies and open-source projects, I enjoy turning complex ideas into working solutions.
+
+**I don't just want to learn technology. I want to build with it.**
+
+---
+
+## ◈ BEYOND THE CODE
+
+<div align="center">
+
+| 🚀 | Experience & Achievements |
+|:---:|:---|
+| 🎓 | B.Tech CSE — CGPA 8.5/10 |
+| 🔬 | Summer Research Intern — IIT Hyderabad |
+| 🌍 | 15 Merged Pull Requests — Social Summer of Code |
+| 🏅 | Google Student Ambassador — Top 100 |
+| ☁️ | Google Developer Groups VITB — Google Cloud Lead |
+| ⚡ | AWS Student Builder Group — Vice Captain |
+| 👨‍🏫 | Mentored 500+ Students |
+| 🛠️ | Led 8 Google Cloud Workshops |
+| 🎯 | Organized 10+ Technical Events |
+| 🏆 | Finalist — Garuda Hackathon |
+
+</div>
+
+---
+
+## ◈ FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 FORESIGHTX
+**AI Decision Intelligence Platform**
+
+An AI-powered decision intelligence system that generates strategies and evaluates fallback plans under simulated disruptions.
+
+`Python` `FastAPI` `Gemma 4` `React` `TypeScript`
+
+<a href="https://github.com/Praneeth2711/FORESIGHTX">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Secure Transactions System
+**Security-focused Transaction Platform**
+
+A transaction platform featuring AES-256-GCM encryption, envelope encryption and authenticated API workflows.
+
+`TypeScript` `Fastify` `Node.js` `AES-256-GCM`
+
+<a href="https://github.com/Praneeth2711">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ⚛️ Quantum Fragility Lab
+**Interactive Quantum Simulator**
+
+A two-qubit simulator with a custom state-vector engine, quantum gates and Bloch sphere visualization.
+
+`React` `JavaScript` `Three.js` `Recharts`
+
+<a href="https://github.com/Praneeth2711/QuantumFragilityLab">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎟️ SkipQ
+**Queue Assistance Platform**
+
+A full-stack queue management platform with role-based access, transactional database updates and automated testing.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma`
+
+<a href="https://github.com/Praneeth2711">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ TECH ARSENAL
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,firebase,sqlite" />
+
+### Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=gcp,aws,docker,githubactions,vercel" />
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma" />
+
+</div>
+
+---
+
+## ◈ OPEN SOURCE JOURNEY
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/15-MERGED%20PULL%20REQUESTS-22C55E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/5-REPOSITORIES-6366F1?style=for-the-badge"/>
+
+</div>
+
+Contributed to open-source repositories through Social Summer of Code, working on:
+
+- REST API development
+- Authentication workflows
+- AI integrations
+- Chat-stream recovery
+- CSRF protection
+- Prometheus monitoring
+
+**Open source isn't just about writing code. It's about learning, collaborating and improving software together.**
+
+---
+
+## ◈ GITHUB PERFORMANCE
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Praneeth2711&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Praneeth2711&theme=tokyonight&hide_border=true&background=0D1117" />
+
+<br/><br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praneeth2711&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+</div>
+
+---
+
+## ◈ MY 3D CONTRIBUTION UNIVERSE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Praneeth2711/Praneeth2711/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+
+</div>
+
+---
+
+## ◈ LET'S CONNECT
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/praneeth-perumalla-3a2754321/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Praneeth2711">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:praneethperumalla27@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💭 A LITTLE REMINDER
+
+**"Great software is built one thoughtful commit at a time."**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer" width="100%" />
+
+</div>
