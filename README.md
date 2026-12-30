@@ -1,6 +1,9 @@
 <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:070B19,40:111C3D,100:312E81&height=280&text=PRANEETH%20PERUMALLA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%20%7C%20%20CLOUD%20%26%20AI%20BUILDER&descSize=14&descAlignY=58&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=230&section=header&text=PRANEETH%20PERUMALLA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20THE%20FUTURE&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+
+</div>
 
 <br/>
 
