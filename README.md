@@ -1,271 +1,294 @@
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:080B16,50:171B3A,100:312E81&height=250&section=header&text=PRANEETH.EXE&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=BEYOND%20THE%20CODE&descAlignY=68&descSize=18&stroke=6366F1&strokeWidth=1](https://capsule-render.vercel.app/api?type=rect\&color=0:080B16,50:171B3A,100:312E81\&height=250\&section=header\&text=PRANEETH.EXE\&fontSize=65\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=45\&desc=BEYOND%20THE%20CODE\&descAlignY=68\&descSize=18\&stroke=6366F1\&strokeWidth=1)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:070B19,40:111C3D,100:312E81&height=280&text=PRANEETH%20PERUMALLA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%20%7C%20%20CLOUD%20%26%20AI%20BUILDER&descSize=14&descAlignY=58&animation=fadeIn"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Cloud+%26+AI+Explorer;Open+Source+Contributor;Turning+Ideas+Into+Engineering+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=67E8F9\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;Cloud+%26+AI+Explorer;Open+Source+Contributor;Turning+Ideas+Into+Engineering+Solutions)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=700&lines=Engineering+Ideas+Into+Reality.;Building+Intelligent+Applications.;Exploring+Cloud+%26+Emerging+Technologies.;Learning+Through+Open+Source." />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Praneeth2711](https://github.com/Praneeth2711)"> \<img src="[https://img.shields.io/badge/GITHUB-PRANEETH2711-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GITHUB-PRANEETH2711-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)"/> \</a>
+<a href="https://github.com/Praneeth2711">
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/praneeth-perumalla-3a2754321/">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/praneeth-perumalla-3a2754321/](https://www.linkedin.com/in/praneeth-perumalla-3a2754321/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
+<br/><br/>
 
-\<br/>\<br/>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### `01 / THE DEVELOPER`
+## 01 — THE PERSON BEHIND THE CODE
 
-\</div>
+*Curiosity drives the exploration. Engineering makes it real.*
 
-\<table>
-\<tr>
-\<td width="60%" valign="top">
+</div>
 
-### Hey, I'm Praneeth 👋
+I'm **Praneeth Perumalla**, a Computer Science undergraduate at Vishnu Institute of Technology.
 
-Computer Science undergraduate at **Vishnu Institute of Technology**.
+I enjoy building software that solves practical problems, exploring intelligent systems, understanding cloud infrastructure and contributing to open-source communities.
 
-I enjoy engineering software, exploring cloud technologies, experimenting with AI and contributing to open-source ecosystems.
+My interests lie at the intersection of:
 
-My journey revolves around building practical solutions, understanding how systems work and continuously pushing my technical boundaries.
+- Full-stack engineering
+- Artificial Intelligence and Generative AI
+- Cloud Computing
+- Software Security
+- Open-source development
 
-**My mindset:** Learn deeply. Build boldly. Contribute meaningfully.
+```typescript
+const Praneeth = {
+    identity: "Developer & Technology Explorer",
+    education: "B.Tech Computer Science",
+    institution: "Vishnu Institute of Technology",
 
-\</td>
-\<td width="40%" valign="top">
+    currentlyExploring: [
+        "Full Stack Engineering",
+        "Cloud Architecture",
+        "Generative AI",
+        "System Design"
+    ],
 
-```javascript
-const developer = {
-  name: "Praneeth",
-  username: "Praneeth2711",
-  education: "B.Tech CSE",
-  focus: [
-    "Full Stack",
-    "Cloud",
-    "AI",
-    "Open Source"
-  ],
-  status: "Building 🚀"
+    philosophy: "Understand deeply. Build thoughtfully."
 };
 ```
 
-\</td>
-\</tr>
-\</table>
+---
+
+<div align="center">
+
+## 02 — THE JOURNEY
+
+*Different experiences. One continuous learning curve.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 RESEARCH
+
+**IIT Hyderabad**
+
+Summer Research Intern
+
+Worked on ATmega328P firmware using embedded C and AVR assembly. Developed a four-digit digital clock with multiplexed seven-segment display.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 OPEN SOURCE
+
+**Social Summer of Code**
+
+Open-Source Contributor
+
+Authored 15 merged pull requests across five repositories, contributing APIs, authentication, AI integrations and monitoring.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ CLOUD COMMUNITY
+
+**GDG VITB**
+
+Google Cloud Lead
+
+Led 8 workshops, mentored 500+ students and organized 10+ technical events.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ LEADERSHIP
+
+**AWS Student Builder Group VITB**
+
+Vice Captain
+
+Co-led technical workshops focused on Kiro and Generative AI on AWS.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/GOOGLE_STUDENT_AMBASSADOR-TOP_100-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE_CLOUD-117%2B_SKILLS_BOOST_BADGES-34A853?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### `02 / EXPERIENCE & IMPACT`
+## 03 — SELECTED ENGINEERING
 
-\<br/>
+*Ideas transformed into working systems.*
 
-\<img src="[https://img.shields.io/badge/IIT_HYDERABAD-SUMMER_RESEARCH_INTERN-6366F1?style=for-the-badge](https://img.shields.io/badge/IIT_HYDERABAD-SUMMER_RESEARCH_INTERN-6366F1?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/OPEN_SOURCE-15_MERGED_PRS-22C55E?style=for-the-badge](https://img.shields.io/badge/OPEN_SOURCE-15_MERGED_PRS-22C55E?style=for-the-badge)"/>
+</div>
 
-\<br/>\<br/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<img src="[https://img.shields.io/badge/GOOGLE_STUDENT_AMBASSADOR-TOP_100-4285F4?style=for-the-badge](https://img.shields.io/badge/GOOGLE_STUDENT_AMBASSADOR-TOP_100-4285F4?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/GDG_VITB-GOOGLE_CLOUD_LEAD-06B6D4?style=for-the-badge](https://img.shields.io/badge/GDG_VITB-GOOGLE_CLOUD_LEAD-06B6D4?style=for-the-badge)"/>
+### 01 / FORESIGHTX
 
-\<br/>\<br/>
+<img src="https://img.shields.io/badge/AI-DECISION_INTELLIGENCE-8B5CF6?style=flat-square"/>
 
-\<img src="[https://img.shields.io/badge/AWS_STUDENT_BUILDER_GROUP-VICE_CAPTAIN-FF9900?style=for-the-badge](https://img.shields.io/badge/AWS_STUDENT_BUILDER_GROUP-VICE_CAPTAIN-FF9900?style=for-the-badge)"/>
+An AI decision intelligence platform that generates strategies and evaluates alternative plans under simulated disruptions.
 
-\</div>
-
-\<br/>
-
-| Achievement               | Impact          |
-| :------------------------ | :-------------- |
-| Google Cloud Workshops    | 8 workshops led |
-| Student Mentorship        | 500+ students   |
-| Technical Events          | 10+ organized   |
-| Google Cloud Skills Boost | 117+ badges     |
-| Social Summer of Code     | 15 merged PRs   |
-| Garuda Hackathon          | Finalist        |
-
----
-
-\<div align="center">
-
-### `03 / SELECTED WORKS`
-
-**Things I've built, engineered and experimented with.**
-
-\</div>
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-\<h3>◈ FORESIGHTX\</h3>
-
-\<img src="[https://img.shields.io/badge/AI-DECISION_INTELLIGENCE-6366F1?style=flat-square](https://img.shields.io/badge/AI-DECISION_INTELLIGENCE-6366F1?style=flat-square)"/>
-
-An AI-powered decision intelligence platform generating strategies and evaluating fallback plans under simulated disruptions.
-
-**Stack**
+**Engineering stack**
 
 `Python` `FastAPI` `Gemma 4` `React` `TypeScript`
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>◈ SKIPQ\</h3>
+### 02 / SKIPQ
 
-\<img src="[https://img.shields.io/badge/FULL_STACK-QUEUE_PLATFORM-06B6D4?style=flat-square](https://img.shields.io/badge/FULL_STACK-QUEUE_PLATFORM-06B6D4?style=flat-square)"/>
+<img src="https://img.shields.io/badge/FULL_STACK-QUEUE_ASSISTANCE-06B6D4?style=flat-square"/>
 
-A queue assistance platform featuring role-based access, transactional database updates and automated testing.
+A queue assistance platform featuring role-based access, transactional database operations and automated testing.
 
-**Stack**
+**Engineering stack**
 
 `Next.js` `TypeScript` `Prisma` `PostgreSQL`
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>◈ SECURE TRANSACTIONS\</h3>
+### 03 / SECURE TRANSACTIONS
 
-\<img src="[https://img.shields.io/badge/SECURITY-ENCRYPTION_SYSTEM-22C55E?style=flat-square](https://img.shields.io/badge/SECURITY-ENCRYPTION_SYSTEM-22C55E?style=flat-square)"/>
+<img src="https://img.shields.io/badge/SECURITY-ENCRYPTED_TRANSACTIONS-22C55E?style=flat-square"/>
 
-A secure transaction system using authenticated encryption, envelope encryption and key versioning.
+A secure transaction system featuring AES-256-GCM encryption, envelope encryption and per-record key versioning.
 
-**Stack**
+**Engineering stack**
 
 `TypeScript` `Fastify` `Node.js` `AES-256-GCM`
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>◈ QUANTUM FRAGILITY LAB\</h3>
+### 04 / QUANTUM FRAGILITY LAB
 
-\<img src="[https://img.shields.io/badge/QUANTUM-INTERACTIVE_SIMULATOR-A855F7?style=flat-square](https://img.shields.io/badge/QUANTUM-INTERACTIVE_SIMULATOR-A855F7?style=flat-square)"/>
+<img src="https://img.shields.io/badge/QUANTUM-INTERACTIVE_SIMULATION-A855F7?style=flat-square"/>
 
-An interactive two-qubit simulator with quantum gates, state-vector calculations and Bloch sphere visualization.
+An interactive two-qubit simulator featuring a custom state-vector engine, quantum gates and Bloch sphere visualization.
 
-**Stack**
+**Engineering stack**
 
 `React` `JavaScript` `Three.js` `Recharts`
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Praneeth2711?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### `04 / TECHNOLOGY ECOSYSTEM`
+## 04 — MY TECHNOLOGY LANDSCAPE
 
-\<br/>
+*The tools I use to turn concepts into applications.*
 
-**PROGRAMMING**
+<br/>
 
-\<img src="[https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark](https://skillicons.dev/icons?i=python,java,c,js,ts\&theme=dark)"/>
+### PROGRAMMING LANGUAGES
 
-\<br/>\<br/>
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript,typescript&theme=dark"/>
 
-**FRONTEND**
+<br/><br/>
 
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind\&theme=dark)"/>
+### FRONTEND ENGINEERING
 
-\<br/>\<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark"/>
 
-**BACKEND & DATABASE**
+<br/><br/>
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,sqlite,firebase&theme=dark](https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,sqlite,firebase\&theme=dark)"/>
+### BACKEND & DATA
 
-\<br/>\<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,sqlite,firebase&theme=dark"/>
 
-**CLOUD & ENGINEERING**
+<br/><br/>
 
-\<img src="[https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,postman&theme=dark](https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,postman\&theme=dark)"/>
+### CLOUD & DEVOPS
 
-\</div>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,vercel&theme=dark"/>
 
----
-
-\<div align="center">
-
-### `05 / OPEN SOURCE TRANSMISSION`
-
-\<br/>
-
-\<img width="75%" src="[https://img.shields.io/badge/15_MERGED_PULL_REQUESTS-ACROSS_5_REPOSITORIES-22C55E?style=for-the-badge](https://img.shields.io/badge/15_MERGED_PULL_REQUESTS-ACROSS_5_REPOSITORIES-22C55E?style=for-the-badge)"/>
-
-\<br/>\<br/>
-
-Contributing to open-source projects through engineering, collaboration and continuous improvement.
-
-**Areas of contribution**
-
-`REST APIs` · `Authentication` · `AI Integrations` · `Security` · `Monitoring`
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### `06 / GITHUB ACTIVITY`
+## 05 — THE CONTRIBUTION SPACE
 
-\<br/>
+*Every contribution is another step forward.*
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Praneeth2711&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=Praneeth2711\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=67E8F9\&icon_color=A78BFA\&text_color=CBD5E1)"/>
+<br/>
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Praneeth2711&theme=tokyonight&hide_border=true&background=080B16&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9](https://github-readme-streak-stats.herokuapp.com/?user=Praneeth2711\&theme=tokyonight\&hide_border=true\&background=080B16\&ring=67E8F9\&fire=A78BFA\&currStreakLabel=67E8F9)"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Praneeth2711&show_icons=true&hide_border=true&bg_color=080B16&title_color=67E8F9&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github"/>
 
-\<br/>\<br/>
+<br/>
 
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Praneeth2711&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=67E8F9](https://github-readme-stats.vercel.app/api/top-langs/?username=Praneeth2711\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=67E8F9)"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Praneeth2711&theme=tokyonight&hide_border=true&background=080B16&ring=67E8F9&fire=8B5CF6&currStreakLabel=67E8F9"/>
 
-\</div>
+<br/><br/>
 
----
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praneeth2711&layout=compact&hide_border=true&bg_color=080B16&title_color=67E8F9&text_color=CBD5E1"/>
 
-\<div align="center">
+<br/><br/>
 
-### `07 / CONTRIBUTION UNIVERSE`
+<img src="https://github-profile-trophy.vercel.app/?username=Praneeth2711&theme=onestar&no-frame=true&no-bg=true&column=6"/>
 
-\<img src="[https://raw.githubusercontent.com/Praneeth2711/Praneeth2711/main/profile-3d-contrib/profile-night-rainbow.svg](https://raw.githubusercontent.com/Praneeth2711/Praneeth2711/main/profile-3d-contrib/profile-night-rainbow.svg)" width="100%"/>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### `08 / ESTABLISH CONNECTION`
+## 06 — OPEN CHANNEL
 
-\<br/>
+*Good ideas become better when people build together.*
 
-\<a href="[https://www.linkedin.com/in/praneeth-perumalla-3a2754321/](https://www.linkedin.com/in/praneeth-perumalla-3a2754321/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
+<br/>
 
-\<a href="mailto\:praneethperumalla27\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-\</a>
+<a href="https://www.linkedin.com/in/praneeth-perumalla-3a2754321/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:praneethperumalla27@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Praneeth2711">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-\<a href="[https://github.com/Praneeth2711](https://github.com/Praneeth2711)">
-\<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-Explore_My_Work-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
+<br/><br/>
 
-\<br/>\<br/>
+### THINK. BUILD. EXPERIMENT. REPEAT.
 
-### `BUILDING TODAY. ENGINEERING TOMORROW.`
+<br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:171B3A,100:080B16&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:312E81,50:171B3A,100:080B16\&height=130\&section=footer)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:111C3D,100:070B19&height=140&section=footer"/>
 
-\</div>
+</div>
