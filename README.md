@@ -1,26 +1,27 @@
+
 <div align="center">
 
-# PRANEETH PERUMALLA
-
-### `SOFTWARE ENGINEER` · `CLOUD ENTHUSIAST` · `OPEN SOURCE CONTRIBUTOR`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=700&lines=Engineering+Ideas+Into+Reality.;Building+Intelligent+Applications.;Exploring+Cloud+%26+Emerging+Technologies.;Learning+Through+Open+Source." alt="Developer introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,50:312E81,100:06B6D4&text=PRANEETH%20PERUMALLA&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=BEYOND%20THE%20CODE&descAlignY=58&descSize=18&animation=fadeIn"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=750&height=60&lines=Full+Stack+Developer+%F0%9F%9A%80;Cloud+%26+AI+Enthusiast+%E2%98%81%EF%B8%8F;Open+Source+Contributor+%F0%9F%8C%8D;Google+Cloud+Lead+%E2%9C%A8;Building+Things+That+Matter."/>
+
+<br/><br/>
+
 <a href="https://github.com/Praneeth2711">
-<img src="https://img.shields.io/badge/GitHub-Praneeth2711-161B22?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-PRANEETH2711-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 <a href="https://www.linkedin.com/in/praneeth-perumalla-3a2754321/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:praneethperumalla27@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Praneeth2711&color=6366f1&style=flat-square&label=PROFILE+VIEWS)
+<img src="https://komarev.com/ghpvc/?username=Praneeth2711&label=PROFILE+VIEWS&color=6366f1&style=flat-square"/>
 
 </div>
 
@@ -34,17 +35,17 @@
 
 </div>
 
-I'm **Praneeth Perumalla**, a Computer Science undergraduate at **Vishnu Institute of Technology**.
+### Hey, I'm Praneeth 👋
 
-I enjoy building software that solves practical problems, exploring intelligent systems, understanding cloud infrastructure and contributing to open-source communities.
+I'm a Computer Science undergraduate at **Vishnu Institute of Technology**, passionate about engineering practical software, exploring intelligent systems and contributing to open-source communities.
 
-My interests lie at the intersection of:
+I enjoy working across:
 
-- Full-stack engineering
+- Full-stack development
 - Artificial Intelligence and Generative AI
 - Cloud Computing
 - Software Security
-- Open-source development
+- Open-source engineering
 
 ```typescript
 const Praneeth = {
@@ -82,9 +83,9 @@ const Praneeth = {
 
 **Summer Research Intern**
 
-- Worked on ATmega328P firmware.
-- Used embedded C and AVR assembly.
-- Developed a four-digit digital clock.
+- Developed ATmega328P firmware.
+- Worked with embedded C and AVR assembly.
+- Built a four-digit digital clock with a multiplexed seven-segment display.
 
 </td>
 <td width="50%" valign="top">
@@ -93,13 +94,12 @@ const Praneeth = {
 
 **Open-Source Contributor**
 
-- 15 merged pull requests.
-- Contributions across five repositories.
+- Authored 15 merged pull requests.
+- Contributed across five repositories.
 - Worked on APIs, authentication and AI integrations.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -110,7 +110,7 @@ const Praneeth = {
 - Led 8 Google Cloud workshops.
 - Mentored 500+ students.
 - Organized 10+ technical events.
-- Earned 117+ Google Cloud Skills Boost badges.
+- Earned 117+ Skills Boost badges.
 
 </td>
 <td width="50%" valign="top">
@@ -149,9 +149,9 @@ const Praneeth = {
 <tr>
 <td width="50%" valign="top">
 
-### 01 — FORESIGHTX
+### ◈ 01 — FORESIGHTX
 
-**AI Decision Intelligence Platform**
+<img src="https://img.shields.io/badge/AI-DECISION_INTELLIGENCE-8B5CF6?style=flat-square"/>
 
 An AI-powered decision intelligence platform that generates strategies and evaluates alternative plans under simulated disruptions.
 
@@ -160,12 +160,11 @@ An AI-powered decision intelligence platform that generates strategies and evalu
 `Python` `FastAPI` `Gemma 4` `React` `TypeScript`
 
 </td>
-
 <td width="50%" valign="top">
 
-### 02 — SKIPQ
+### ◈ 02 — SKIPQ
 
-**Queue Assistance Platform**
+<img src="https://img.shields.io/badge/FULL_STACK-QUEUE_PLATFORM-06B6D4?style=flat-square"/>
 
 A queue assistance platform featuring role-based access, transactional database operations and automated testing.
 
@@ -175,13 +174,12 @@ A queue assistance platform featuring role-based access, transactional database 
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 03 — SECURE TRANSACTIONS
+### ◈ 03 — SECURE TRANSACTIONS
 
-**Security-focused Transaction Platform**
+<img src="https://img.shields.io/badge/SECURITY-ENCRYPTION-22C55E?style=flat-square"/>
 
 A secure transaction system featuring AES-256-GCM encryption, envelope encryption and per-record key versioning.
 
@@ -190,12 +188,11 @@ A secure transaction system featuring AES-256-GCM encryption, envelope encryptio
 `TypeScript` `Fastify` `Node.js` `AES-256-GCM`
 
 </td>
-
 <td width="50%" valign="top">
 
-### 04 — QUANTUM FRAGILITY LAB
+### ◈ 04 — QUANTUM FRAGILITY LAB
 
-**Interactive Quantum Simulator**
+<img src="https://img.shields.io/badge/QUANTUM-INTERACTIVE_SIMULATOR-A855F7?style=flat-square"/>
 
 An interactive two-qubit simulator featuring a custom state-vector engine, quantum gates and Bloch sphere visualization.
 
@@ -227,25 +224,25 @@ An interactive two-qubit simulator featuring a custom state-vector engine, quant
 
 ### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark"/>
 
 <br/><br/>
 
 ### FRONTEND DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark"/>
 
 <br/><br/>
 
 ### BACKEND & DATABASE
 
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,sqlite,firebase&theme=dark" alt="Backend technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,sqlite,firebase&theme=dark"/>
 
 <br/><br/>
 
 ### CLOUD & DEVOPS
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,vercel&theme=dark" alt="Cloud and DevOps technologies"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,vercel&theme=dark"/>
 
 </div>
 
@@ -253,7 +250,7 @@ An interactive two-qubit simulator featuring a custom state-vector engine, quant
 
 <div align="center">
 
-## 05 / OPEN SOURCE
+## 05 / OPEN SOURCE TRANSMISSION
 
 *Building better software through collaboration.*
 
@@ -265,9 +262,7 @@ An interactive two-qubit simulator featuring a custom state-vector engine, quant
 
 <br/><br/>
 
-My contributions through Social Summer of Code include:
-
-| Area | Contribution |
+| Contribution Area | Work |
 |:---|:---|
 | Backend | REST API development |
 | Security | CSRF protection |
@@ -282,17 +277,13 @@ My contributions through Social Summer of Code include:
 
 <div align="center">
 
-## 06 / GITHUB ACTIVITY
+## 06 / CONTRIBUTION UNIVERSE
 
-*Consistency is built one contribution at a time.*
+*Every commit tells a story.*
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Praneeth2711&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Praneeth2711&theme=tokyonight&hide_border=true&background=0D1117&ring=67E8F9&fire=8B5CF6&currStreakLabel=67E8F9" alt="GitHub contribution streak"/>
-
-<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Praneeth2711&bg_color=080B16&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY" width="100%"/>
 
 </div>
 
@@ -300,7 +291,23 @@ My contributions through Social Summer of Code include:
 
 <div align="center">
 
-## 07 / LET'S CONNECT
+## 07 / GITHUB STATISTICS
+
+*Consistency is built one contribution at a time.*
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Praneeth2711&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Praneeth2711&theme=tokyonight&hide_border=true&background=0D1117&ring=67E8F9&fire=8B5CF6&currStreakLabel=67E8F9"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 08 / ESTABLISH CONNECTION
 
 *Good ideas become better when people build together.*
 
@@ -324,6 +331,9 @@ My contributions through Social Summer of Code include:
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:080B16&height=150&section=footer&animation=fadeIn" width="100%"/>
+
 <sub>Designed with curiosity. Built with purpose. Maintained with passion.</sub>
 
 </div>
+````
